@@ -1,0 +1,22 @@
+# Terraform state files — never commit
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude all .tfvars files that may contain sensitive variable values
+*.tfvars
+*.tfvars.json
+
+# Terraform lock file is safe to commit (tracks provider versions)
+# .terraform.lock.hcl
+
+# Terraform CLI configuration
+.terraformrc
+terraform.rc
+
+# Terraform working directories (downloaded providers and modules)
+**/.terraform/
