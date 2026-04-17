@@ -1,0 +1,9 @@
+# terraform.tfvars — local variable overrides
+# DO NOT commit this file to Git if it contains sensitive values.
+# Add terraform.tfvars to your .gitignore.
+
+# IMPORTANT: S3 bucket names must be globally unique.
+# Replace the value below with your own unique name.
+bucket_name = "my-learn-tf-bucket-CHANGEME"
+environment = "dev"
+region      = "us-east-1"

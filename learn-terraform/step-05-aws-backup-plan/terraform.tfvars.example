@@ -1,0 +1,29 @@
+# terraform.tfvars.example
+# Copy this file to terraform.tfvars and fill in your values.
+# DO NOT commit terraform.tfvars to Git.
+
+region      = "us-east-1"
+project     = "learn-tf"
+environment = "dev"
+
+# KMS key pending deletion window (days)
+kms_deletion_window_days = 30
+
+# Daily backup schedule & retention
+daily_schedule          = "cron(0 2 * * ? *)"   # Every day at 02:00 UTC
+daily_start_window      = 120
+daily_completion_window = 360
+daily_delete_after_days = 35
+
+# Weekly backup schedule & retention
+weekly_schedule          = "cron(0 3 ? * SUN *)"   # Every Sunday at 03:00 UTC
+weekly_delete_after_days = 90
+
+# Monthly backup schedule & retention
+monthly_schedule               = "cron(0 4 1 * ? *)"   # 1st of each month at 04:00 UTC
+monthly_cold_storage_after_days = 90
+monthly_delete_after_days      = 365
+
+# Optional: set an email to receive backup event notifications
+# Leave empty ("") to skip email subscription
+notification_email = ""
